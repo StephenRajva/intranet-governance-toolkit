@@ -1,0 +1,181 @@
+site_url,site_name,department,template,owner,created,last_activity,files,storage_mb,page_views_90d,members,external_sharing
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Risk Consulting Project 001,Risk Consulting,Project,owner036@northbridge.example,2024-06-28,2026-07-10,426,1882.7,25,62,False
+https://northbridge.sharepoint.example/sites/deal-advisory-project-002,Deal Advisory Project 002,Deal Advisory,Project,owner024@northbridge.example,2021-02-20,2026-06-15,134,598.9,33,53,False
+https://northbridge.sharepoint.example/sites/risk-consulting-project-003,Risk Consulting Project 003,Risk Consulting,Project,owner047@northbridge.example,2022-03-04,2026-11-18,21,45.2,707,86,False
+https://northbridge.sharepoint.example/sites/legal-team-004,Legal Team 004,Legal,Team,owner107@northbridge.example,2021-09-03,2026-11-16,76,160.1,835,152,False
+https://northbridge.sharepoint.example/sites/tax-team-005,Tax Team 005,Tax,Team,owner058@northbridge.example,2025-06-05,2026-10-19,117,134.8,262,97,False
+https://northbridge.sharepoint.example/sites/advisory-team-006,Advisory Team 006,Advisory,Team,owner004@northbridge.example,2025-10-04,2026-12-01,45,123.2,455,178,False
+https://northbridge.sharepoint.example/sites/marketing-team-007,Marketing Team 007,Marketing,Team,owner074@northbridge.example,2023-05-04,2026-10-25,49,160.5,0,243,False
+https://northbridge.sharepoint.example/sites/finance-team-008,Finance Team 008,Finance,Team,owner079@northbridge.example,2026-01-03,2026-10-07,75,129.4,638,25,False
+https://northbridge.sharepoint.example/sites/advisory-project-009,Advisory Project 009,Advisory,Project,owner095@northbridge.example,2022-06-04,2026-11-29,62,214.3,372,157,False
+https://northbridge.sharepoint.example/sites/finance-team-010,Finance Team 010,Finance,Team,owner060@northbridge.example,2024-04-26,2026-11-06,57,209.6,1310,223,False
+https://northbridge.sharepoint.example/sites/finance-team-011,Finance Team 011,Finance,Team,owner066@northbridge.example,2021-10-01,2026-08-21,270,861.7,33,99,False
+https://northbridge.sharepoint.example/sites/finance-team-012,Finance Team 012,Finance,Team,owner004@northbridge.example,2021-05-28,2025-08-18,10,21.1,25,75,False
+https://northbridge.sharepoint.example/sites/advisory-communication-013,Advisory Communication 013,Advisory,Communication,owner115@northbridge.example,2023-03-16,2026-06-25,59,218.9,11,74,False
+https://northbridge.sharepoint.example/sites/legal-project-014,Legal Project 014,Legal,Project,owner089@northbridge.example,2022-04-18,2026-11-29,2,1.3,731,68,False
+https://northbridge.sharepoint.example/sites/people-communication-015,People Communication 015,People,Communication,owner071@northbridge.example,2022-09-23,2026-10-21,65,229.2,608,200,False
+https://northbridge.sharepoint.example/sites/people-team-016,People Team 016,People,Team,owner076@northbridge.example,2026-05-31,2026-06-23,27,29.3,27,107,False
+https://northbridge.sharepoint.example/sites/legal-communication-017,Legal Communication 017,Legal,Communication,owner057@northbridge.example,2024-09-05,2026-10-21,7,17.8,2,114,False
+https://northbridge.sharepoint.example/sites/marketing-team-018,Marketing Team 018,Marketing,Team,owner003@northbridge.example,2024-07-17,2025-01-16,7,18.9,9,245,False
+https://northbridge.sharepoint.example/sites/audit-project-019,Audit Project 019,Audit,Project,owner093@northbridge.example,2023-11-23,2026-07-29,84,92.1,22,105,False
+https://northbridge.sharepoint.example/sites/legal-team-020,Legal Team 020,Legal,Team,owner051@northbridge.example,2023-09-08,2026-11-15,53,22.6,1149,235,False
+https://northbridge.sharepoint.example/sites/it-communication-021,IT Communication 021,IT,Communication,owner018@northbridge.example,2024-11-06,2026-10-14,170,544.0,545,79,False
+https://northbridge.sharepoint.example/sites/risk-consulting-team-022,Risk Consulting Team 022,Risk Consulting,Team,owner036@northbridge.example,2025-10-20,2026-11-14,103,35.4,632,4,False
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Advisory Communication 023,Advisory,Communication,owner108@northbridge.example,2022-09-14,2026-11-03,224,390.1,355,195,False
+https://northbridge.sharepoint.example/sites/tax-team-024,Tax Team 024,Tax,Team,owner041@northbridge.example,2025-06-03,2026-11-06,58,189.8,1116,97,False
+https://northbridge.sharepoint.example/sites/advisory-project-025,Advisory Project 025,Advisory,Project,owner031@northbridge.example,2023-11-09,2026-06-20,369,1556.6,16,194,False
+https://northbridge.sharepoint.example/sites/people-team-026,People Team 026,People,Team,owner067@northbridge.example,2024-12-11,2026-08-20,104,153.6,6,59,False
+https://northbridge.sharepoint.example/sites/risk-consulting-team-027,Risk Consulting Team 027,Risk Consulting,Team,owner024@northbridge.example,2024-08-26,2026-11-27,21,29.2,0,70,False
+https://northbridge.sharepoint.example/sites/legal-project-028,Legal Project 028,Legal,Project,owner109@northbridge.example,2022-12-21,2026-11-16,3,4.3,155,126,False
+https://northbridge.sharepoint.example/sites/audit-project-029,Audit Project 029,Audit,Project,owner060@northbridge.example,2025-03-28,2026-11-12,36,12.4,0,230,False
+https://northbridge.sharepoint.example/sites/advisory-team-030,Advisory Team 030,Advisory,Team,owner001@northbridge.example,2022-12-14,2026-06-20,106,73.7,11,126,False
+https://northbridge.sharepoint.example/sites/it-team-031,IT Team 031,IT,Team,owner004@northbridge.example,2025-01-17,2026-11-07,24,13.7,0,70,False
+https://northbridge.sharepoint.example/sites/advisory-team-032,Advisory Team 032,Advisory,Team,owner066@northbridge.example,2025-03-02,2026-10-05,28,39.4,465,22,False
+https://northbridge.sharepoint.example/sites/legal-team-033,Legal Team 033,Legal,Team,owner065@northbridge.example,2024-06-03,2026-11-10,200,424.1,43,175,False
+https://northbridge.sharepoint.example/sites/legal-team-034,Legal Team 034,Legal,Team,owner098@northbridge.example,2025-12-19,2026-10-19,41,57.7,1214,205,False
+https://northbridge.sharepoint.example/sites/it-team-035,IT Team 035,IT,Team,owner089@northbridge.example,2026-08-29,2026-11-01,109,216.8,294,206,False
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-036,Risk Consulting Communication 036,Risk Consulting,Communication,owner090@northbridge.example,2026-05-16,2026-05-16,68,169.5,17,117,False
+https://northbridge.sharepoint.example/sites/legal-team-037,Legal Team 037,Legal,Team,owner063@northbridge.example,2022-05-25,2026-10-31,6,2.8,528,42,False
+https://northbridge.sharepoint.example/sites/finance-team-038,Finance Team 038,Finance,Team,owner076@northbridge.example,2022-01-23,2026-06-17,35,85.0,23,206,False
+https://northbridge.sharepoint.example/sites/finance-communication-039,Finance Communication 039,Finance,Communication,owner088@northbridge.example,2021-03-09,2024-08-15,146,60.3,9,4,False
+https://northbridge.sharepoint.example/sites/legal-team-040,Legal Team 040,Legal,Team,owner119@northbridge.example,2022-10-19,2026-10-29,69,244.7,817,25,False
+https://northbridge.sharepoint.example/sites/tax-team-041,Tax Team 041,Tax,Team,owner034@northbridge.example,2024-01-23,2026-11-15,23,71.6,802,216,False
+https://northbridge.sharepoint.example/sites/audit-team-042,Audit Team 042,Audit,Team,owner023@northbridge.example,2025-09-09,2025-11-19,202,271.2,28,123,False
+https://northbridge.sharepoint.example/sites/people-communication-043,People Communication 043,People,Communication,owner030@northbridge.example,2024-11-12,2026-06-24,93,122.2,34,198,False
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-044,Risk Consulting Communication 044,Risk Consulting,Communication,owner042@northbridge.example,2024-10-27,2026-11-28,48,47.3,756,91,False
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Risk Consulting Team 045,Risk Consulting,Team,owner112@northbridge.example,2023-04-12,2026-06-14,861,1067.6,26,100,False
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Deal Advisory Team 046,Deal Advisory,Team,owner039@northbridge.example,2021-06-19,2026-10-22,130,195.5,1358,113,False
+https://northbridge.sharepoint.example/sites/audit-team-047,Audit Team 047,Audit,Team,owner011@northbridge.example,2026-02-08,2026-08-02,80,335.1,33,31,False
+https://northbridge.sharepoint.example/sites/advisory-team-048,Advisory Team 048,Advisory,Team,owner004@northbridge.example,2021-04-22,2026-10-13,112,75.8,559,203,False
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Deal Advisory Team 049,Deal Advisory,Team,owner008@northbridge.example,2021-03-05,2025-04-21,461,1211.2,36,142,True
+https://northbridge.sharepoint.example/sites/finance-team-050,Finance Team 050,Finance,Team,owner064@northbridge.example,2021-03-24,2026-11-29,92,149.0,454,37,False
+https://northbridge.sharepoint.example/sites/finance-communication-051,Finance Communication 051,Finance,Communication,owner077@northbridge.example,2025-11-10,2026-08-31,156,420.2,1,83,False
+https://northbridge.sharepoint.example/sites/deal-advisory-team-052,Deal Advisory Team 052,Deal Advisory,Team,owner068@northbridge.example,2025-11-12,2026-11-18,42,19.2,591,241,False
+https://northbridge.sharepoint.example/sites/tax-team-053,Tax Team 053,Tax,Team,owner075@northbridge.example,2024-04-14,2026-11-08,292,1087.8,877,89,False
+https://northbridge.sharepoint.example/sites/tax-team-054,Tax Team 054,Tax,Team,owner030@northbridge.example,2025-04-26,2026-11-26,438,580.8,1065,88,False
+https://northbridge.sharepoint.example/sites/it-team-055,IT Team 055,IT,Team,owner061@northbridge.example,2026-09-27,2026-10-26,96,60.5,0,190,False
+https://northbridge.sharepoint.example/sites/people-team-056,People Team 056,People,Team,owner009@northbridge.example,2022-08-13,2026-07-20,10,15.5,24,233,False
+https://northbridge.sharepoint.example/sites/advisory-team-057,Advisory Team 057,Advisory,Team,owner085@northbridge.example,2026-01-19,2026-10-15,48,140.2,409,11,False
+https://northbridge.sharepoint.example/sites/marketing-communication-058,Marketing Communication 058,Marketing,Communication,owner042@northbridge.example,2024-01-09,2026-10-29,180,777.5,734,136,False
+https://northbridge.sharepoint.example/sites/marketing-team-059,Marketing Team 059,Marketing,Team,owner063@northbridge.example,2025-09-04,2026-11-14,121,36.6,689,83,False
+https://northbridge.sharepoint.example/sites/audit-team-060,Audit Team 060,Audit,Team,owner087@northbridge.example,2026-09-25,2026-09-25,3,9.8,17,241,False
+https://northbridge.sharepoint.example/sites/audit-project-061,Audit Project 061,Audit,Project,owner037@northbridge.example,2024-09-17,2026-11-14,118,273.1,0,208,False
+https://northbridge.sharepoint.example/sites/deal-advisory-project-062,Deal Advisory Project 062,Deal Advisory,Project,owner076@northbridge.example,2023-10-08,2026-06-13,79,243.0,11,51,False
+https://northbridge.sharepoint.example/sites/people-project-063,People Project 063,People,Project,owner115@northbridge.example,2023-09-09,2026-07-07,74,297.7,39,139,False
+https://northbridge.sharepoint.example/sites/people-team-064,People Team 064,People,Team,owner018@northbridge.example,2021-04-10,2026-10-15,98,78.1,0,92,False
+https://northbridge.sharepoint.example/sites/advisory-team-065,Advisory Team 065,Advisory,Team,owner114@northbridge.example,2022-04-21,2026-11-22,263,505.2,367,31,False
+https://northbridge.sharepoint.example/sites/tax-team-066,Tax Team 066,Tax,Team,owner069@northbridge.example,2023-07-05,2026-10-29,17,16.9,453,20,False
+https://northbridge.sharepoint.example/sites/advisory-team-067,Advisory Team 067,Advisory,Team,owner060@northbridge.example,2025-03-28,2026-07-08,847,3671.9,35,233,False
+https://northbridge.sharepoint.example/sites/advisory-team-068,Advisory Team 068,Advisory,Team,owner018@northbridge.example,2025-10-06,2026-10-29,4,11.1,926,239,False
+https://northbridge.sharepoint.example/sites/legal-project-069,Legal Project 069,Legal,Project,owner061@northbridge.example,2023-06-10,2026-07-15,522,1933.2,1,45,True
+https://northbridge.sharepoint.example/sites/marketing-project-070,Marketing Project 070,Marketing,Project,owner009@northbridge.example,2021-08-10,2026-11-21,65,65.7,422,194,False
+https://northbridge.sharepoint.example/sites/legal-team-071,Legal Team 071,Legal,Team,owner016@northbridge.example,2022-09-20,2026-10-08,9,36.2,1312,63,False
+https://northbridge.sharepoint.example/sites/advisory-team-072,Advisory Team 072,Advisory,Team,owner007@northbridge.example,2022-05-22,2026-10-13,88,235.0,2079,41,False
+https://northbridge.sharepoint.example/sites/audit-team-073,Audit Team 073,Audit,Team,owner056@northbridge.example,2023-03-11,2026-10-13,108,254.6,342,183,False
+https://northbridge.sharepoint.example/sites/risk-consulting-team-074,Risk Consulting Team 074,Risk Consulting,Team,owner050@northbridge.example,2022-10-23,2026-11-20,49,62.6,0,162,False
+https://northbridge.sharepoint.example/sites/audit-communication-075,Audit Communication 075,Audit,Communication,owner005@northbridge.example,2022-07-08,2026-11-22,9,35.0,71,74,False
+https://northbridge.sharepoint.example/sites/marketing-team-076,Marketing Team 076,Marketing,Team,owner016@northbridge.example,2025-08-02,2026-08-25,150,453.4,28,66,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-077,Risk Consulting Communication 077,Risk Consulting,Communication,owner061@northbridge.example,2024-09-23,2026-11-12,45,92.2,745,208,False
+https://northbridge.sharepoint.example/sites/finance-communication-078,Finance Communication 078,Finance,Communication,owner058@northbridge.example,2023-07-10,2025-03-12,15,11.1,9,36,False
+https://northbridge.sharepoint.example/sites/advisory-team-079,Advisory Team 079,Advisory,Team,owner018@northbridge.example,2021-12-24,2026-05-14,0,0.0,26,57,False
+https://northbridge.sharepoint.example/sites/legal-team-080,Legal Team 080,Legal,Team,owner003@northbridge.example,2023-04-15,2026-08-11,111,370.3,13,128,False
+https://northbridge.sharepoint.example/sites/legal-team-081,Legal Team 081,Legal,Team,owner096@northbridge.example,2022-01-30,2026-08-15,89,314.0,19,224,False
+https://northbridge.sharepoint.example/sites/audit-communication-082,Audit Communication 082,Audit,Communication,owner040@northbridge.example,2023-10-26,2026-07-21,85,294.1,9,216,False
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Risk Consulting Project 083,Risk Consulting,Project,owner085@northbridge.example,2021-03-30,2026-11-19,419,1211.8,516,81,False
+https://northbridge.sharepoint.example/sites/marketing-team-084,Marketing Team 084,Marketing,Team,owner056@northbridge.example,2023-03-11,2026-11-06,60,61.3,846,197,False
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Marketing Communication 085,Marketing,Communication,owner093@northbridge.example,2025-05-25,2026-10-31,257,1017.8,43,139,False
+https://northbridge.sharepoint.example/sites/deal-advisory-project-086,Deal Advisory Project 086,Deal Advisory,Project,owner055@northbridge.example,2022-06-07,2026-11-13,35,82.5,900,97,False
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Risk Consulting Team 087,Risk Consulting,Team,owner063@northbridge.example,2026-01-22,2026-11-16,202,906.4,500,109,False
+https://northbridge.sharepoint.example/sites/tax-team-088,Tax Team 088,Tax,Team,owner100@northbridge.example,2022-03-09,2026-08-14,94,181.5,12,112,False
+https://northbridge.sharepoint.example/sites/audit-team-089,Audit Team 089,Audit,Team,owner055@northbridge.example,2026-02-12,2026-02-12,27,16.8,6,132,False
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Deal Advisory Project 090,Deal Advisory,Project,owner093@northbridge.example,2025-04-25,2026-02-22,161,106.9,8,11,False
+https://northbridge.sharepoint.example/sites/people-team-091,People Team 091,People,Team,owner005@northbridge.example,2022-12-26,2026-03-13,2,8.1,28,87,False
+https://northbridge.sharepoint.example/sites/finance-team-092,Finance Team 092,Finance,Team,owner072@northbridge.example,2025-12-06,2026-11-11,27,38.1,1006,48,False
+https://northbridge.sharepoint.example/sites/marketing-team-093,Marketing Team 093,Marketing,Team,owner042@northbridge.example,2021-04-02,2026-07-27,484,419.5,8,196,False
+https://northbridge.sharepoint.example/sites/tax-project-094,Tax Project 094,Tax,Project,owner063@northbridge.example,2025-04-05,2026-03-29,103,157.6,23,78,False
+https://northbridge.sharepoint.example/sites/risk-consulting-team-095,Risk Consulting Team 095,Risk Consulting,Team,owner059@northbridge.example,2026-09-09,2026-11-12,109,210.6,905,24,False
+https://northbridge.sharepoint.example/sites/it-team-096,IT Team 096,IT,Team,owner091@northbridge.example,2025-01-10,2025-01-10,20,10.1,37,133,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-097,Risk Consulting Team 097,Risk Consulting,Team,owner024@northbridge.example,2026-06-05,2026-10-21,24,12.4,1418,205,False
+https://northbridge.sharepoint.example/sites/advisory-team-098,Advisory Team 098,Advisory,Team,owner030@northbridge.example,2024-07-21,2024-09-14,22,29.5,27,76,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-099,Risk Consulting Project 099,Risk Consulting,Project,owner043@northbridge.example,2022-09-14,2026-11-11,58,30.5,779,205,False
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Advisory Communication 100,Advisory,Communication,owner115@northbridge.example,2024-08-05,2026-10-09,204,379.3,702,180,False
+https://northbridge.sharepoint.example/sites/deal-advisory-project-101,Deal Advisory Project 101,Deal Advisory,Project,owner029@northbridge.example,2021-12-04,2026-10-28,59,191.7,0,88,False
+https://northbridge.sharepoint.example/sites/advisory-communication-102,Advisory Communication 102,Advisory,Communication,owner039@northbridge.example,2022-03-25,2026-07-09,130,423.0,4,117,False
+https://northbridge.sharepoint.example/sites/tax-team-103,Tax Team 103,Tax,Team,owner079@northbridge.example,2025-11-15,2026-11-14,53,21.0,903,161,False
+https://northbridge.sharepoint.example/sites/advisory-project-104,Advisory Project 104,Advisory,Project,owner024@northbridge.example,2024-08-07,2025-07-01,3,7.0,28,239,False
+https://northbridge.sharepoint.example/sites/it-team-105,IT Team 105,IT,Team,owner032@northbridge.example,2025-07-25,2026-11-04,101,267.1,1021,236,False
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-106,Risk Consulting Communication 106,Risk Consulting,Communication,owner079@northbridge.example,2026-03-22,2026-03-22,173,106.1,36,155,False
+https://northbridge.sharepoint.example/sites/deal-advisory-team-107,Deal Advisory Team 107,Deal Advisory,Team,owner053@northbridge.example,2024-02-29,2026-01-29,80,44.3,24,185,False
+https://northbridge.sharepoint.example/sites/legal-communication-108,Legal Communication 108,Legal,Communication,owner048@northbridge.example,2024-11-23,2026-06-29,153,96.4,39,87,False
+https://northbridge.sharepoint.example/sites/it-team-109,IT Team 109,IT,Team,owner039@northbridge.example,2026-03-05,2026-11-22,235,276.9,797,182,False
+https://northbridge.sharepoint.example/sites/people-team-110,People Team 110,People,Team,owner002@northbridge.example,2022-05-21,2026-10-23,195,468.4,683,210,False
+https://northbridge.sharepoint.example/sites/advisory-communication-111,Advisory Communication 111,Advisory,Communication,owner088@northbridge.example,2021-07-05,2026-05-04,66,255.7,36,26,False
+https://northbridge.sharepoint.example/sites/finance-team-112,Finance Team 112,Finance,Team,owner081@northbridge.example,2021-02-05,2026-10-24,106,230.6,892,146,False
+https://northbridge.sharepoint.example/sites/people-project-113,People Project 113,People,Project,owner034@northbridge.example,2023-04-11,2025-12-02,161,486.3,39,56,False
+https://northbridge.sharepoint.example/sites/marketing-team-114,Marketing Team 114,Marketing,Team,owner063@northbridge.example,2024-01-29,2026-11-02,121,467.2,188,110,False
+https://northbridge.sharepoint.example/sites/people-team-115,People Team 115,People,Team,owner023@northbridge.example,2022-10-30,2026-10-19,346,1475.5,1081,38,False
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-116,Risk Consulting Communication 116,Risk Consulting,Communication,owner059@northbridge.example,2023-03-22,2026-10-12,71,207.9,368,23,False
+https://northbridge.sharepoint.example/sites/marketing-project-117,Marketing Project 117,Marketing,Project,owner022@northbridge.example,2023-03-14,2026-11-27,221,778.6,893,118,False
+https://northbridge.sharepoint.example/sites/marketing-project-118,Marketing Project 118,Marketing,Project,owner113@northbridge.example,2024-12-05,2026-11-20,52,167.2,1286,157,False
+https://northbridge.sharepoint.example/sites/legal-communication-119,Legal Communication 119,Legal,Communication,owner113@northbridge.example,2022-08-08,2025-11-07,9,20.3,24,188,False
+https://northbridge.sharepoint.example/sites/legal-team-120,Legal Team 120,Legal,Team,owner096@northbridge.example,2023-04-27,2026-10-17,285,1093.5,228,151,False
+https://northbridge.sharepoint.example/sites/audit-team-121,Audit Team 121,Audit,Team,owner021@northbridge.example,2023-03-08,2026-11-02,283,959.6,768,52,False
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Risk Consulting Project 122,Risk Consulting,Project,owner087@northbridge.example,2022-01-15,2026-12-01,185,256.9,0,2,False
+https://northbridge.sharepoint.example/sites/it-project-123,IT Project 123,IT,Project,owner076@northbridge.example,2021-03-07,2026-11-22,8,5.6,919,224,False
+https://northbridge.sharepoint.example/sites/advisory-communication-124,Advisory Communication 124,Advisory,Communication,owner080@northbridge.example,2024-01-08,2026-10-09,31,104.6,802,112,True
+https://northbridge.sharepoint.example/sites/people-team-125,People Team 125,People,Team,owner030@northbridge.example,2024-06-30,2026-11-16,49,89.7,604,159,False
+https://northbridge.sharepoint.example/sites/audit-team-126,Audit Team 126,Audit,Team,owner022@northbridge.example,2021-02-28,2026-11-01,145,547.5,506,164,False
+https://northbridge.sharepoint.example/sites/tax-project-127,Tax Project 127,Tax,Project,owner070@northbridge.example,2024-01-05,2026-10-21,151,421.8,1148,101,False
+https://northbridge.sharepoint.example/sites/people-communication-128,People Communication 128,People,Communication,owner085@northbridge.example,2022-09-09,2026-10-28,8,3.3,613,52,False
+https://northbridge.sharepoint.example/sites/people-communication-129,People Communication 129,People,Communication,owner031@northbridge.example,2025-01-07,2026-10-29,153,242.4,1475,110,False
+https://northbridge.sharepoint.example/sites/advisory-team-130,Advisory Team 130,Advisory,Team,owner018@northbridge.example,2022-07-05,2026-12-01,171,441.5,0,135,False
+https://northbridge.sharepoint.example/sites/marketing-team-131,Marketing Team 131,Marketing,Team,owner027@northbridge.example,2024-01-15,2026-10-20,26,45.9,1184,205,False
+https://northbridge.sharepoint.example/sites/legal-team-132,Legal Team 132,Legal,Team,owner057@northbridge.example,2024-03-18,2025-09-28,30,30.4,37,189,False
+https://northbridge.sharepoint.example/sites/finance-team-133,Finance Team 133,Finance,Team,owner050@northbridge.example,2026-07-25,2026-10-08,77,36.6,872,236,False
+https://northbridge.sharepoint.example/sites/tax-team-134,Tax Team 134,Tax,Team,owner096@northbridge.example,2022-02-01,2026-12-01,953,3043.0,952,126,True
+https://northbridge.sharepoint.example/sites/it-team-135,IT Team 135,IT,Team,owner025@northbridge.example,2026-04-05,2026-11-21,93,390.4,0,38,False
+https://northbridge.sharepoint.example/sites/legal-project-136,Legal Project 136,Legal,Project,owner047@northbridge.example,2022-04-05,2026-11-24,131,164.1,0,25,False
+https://northbridge.sharepoint.example/sites/it-team-137,IT Team 137,IT,Team,owner075@northbridge.example,2021-10-13,2026-08-17,72,220.6,39,87,False
+https://northbridge.sharepoint.example/sites/advisory-team-138,Advisory Team 138,Advisory,Team,owner118@northbridge.example,2025-03-25,2026-11-30,12,41.5,659,247,False
+https://northbridge.sharepoint.example/sites/legal-team-139,Legal Team 139,Legal,Team,owner090@northbridge.example,2022-02-23,2026-10-04,106,400.9,356,69,False
+https://northbridge.sharepoint.example/sites/it-team-140,IT Team 140,IT,Team,owner066@northbridge.example,2023-06-17,2026-06-17,86,235.2,13,119,False
+https://northbridge.sharepoint.example/sites/audit-team-141,Audit Team 141,Audit,Team,owner062@northbridge.example,2021-12-07,2026-10-16,42,163.5,994,138,False
+https://northbridge.sharepoint.example/sites/deal-advisory-team-142,Deal Advisory Team 142,Deal Advisory,Team,owner003@northbridge.example,2021-03-28,2024-08-20,83,215.6,17,10,False
+https://northbridge.sharepoint.example/sites/people-communication-143,People Communication 143,People,Communication,owner055@northbridge.example,2026-07-18,2026-07-18,28,69.0,16,30,False
+https://northbridge.sharepoint.example/sites/legal-project-144,Legal Project 144,Legal,Project,owner012@northbridge.example,2025-08-21,2026-11-13,150,51.0,354,7,False
+https://northbridge.sharepoint.example/sites/it-project-145,IT Project 145,IT,Project,owner045@northbridge.example,2025-08-30,2026-11-26,68,107.9,83,6,False
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Deal Advisory Project 146,Deal Advisory,Project,owner060@northbridge.example,2026-04-20,2026-04-20,218,801.7,3,10,False
+https://northbridge.sharepoint.example/sites/people-communication-147,People Communication 147,People,Communication,owner116@northbridge.example,2020-12-21,2026-10-06,28,26.6,970,222,False
+https://northbridge.sharepoint.example/sites/finance-team-148,Finance Team 148,Finance,Team,owner080@northbridge.example,2021-03-06,2026-10-03,47,178.7,0,229,False
+https://northbridge.sharepoint.example/sites/advisory-team-149,Advisory Team 149,Advisory,Team,owner002@northbridge.example,2026-01-08,2026-10-17,41,133.9,324,25,False
+https://northbridge.sharepoint.example/sites/finance-communication-150,Finance Communication 150,Finance,Communication,owner044@northbridge.example,2025-01-03,2026-06-12,54,44.9,12,113,False
+https://northbridge.sharepoint.example/sites/legal-team-151,Legal Team 151,Legal,Team,owner094@northbridge.example,2021-12-17,2024-10-01,223,394.8,28,45,False
+https://northbridge.sharepoint.example/sites/audit-communication-152,Audit Communication 152,Audit,Communication,owner040@northbridge.example,2025-10-14,2026-06-07,67,71.6,14,181,False
+https://northbridge.sharepoint.example/sites/deal-advisory-team-153,Deal Advisory Team 153,Deal Advisory,Team,owner052@northbridge.example,2022-09-15,2026-11-22,29,93.7,328,59,False
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-154,Deal Advisory Communication 154,Deal Advisory,Communication,owner057@northbridge.example,2021-03-26,2026-11-16,91,40.8,629,115,False
+https://northbridge.sharepoint.example/sites/people-team-155,People Team 155,People,Team,owner080@northbridge.example,2026-06-14,2026-06-14,3,8.0,7,161,False
+https://northbridge.sharepoint.example/sites/risk-consulting-team-156,Risk Consulting Team 156,Risk Consulting,Team,owner037@northbridge.example,2024-08-25,2026-06-27,123,409.5,35,230,False
+https://northbridge.sharepoint.example/sites/it-project-157,IT Project 157,IT,Project,owner088@northbridge.example,2023-04-08,2026-10-04,270,511.2,561,84,False
+https://northbridge.sharepoint.example/sites/it-team-158,IT Team 158,IT,Team,owner103@northbridge.example,2024-03-11,2025-10-16,127,276.9,31,194,False
+https://northbridge.sharepoint.example/sites/finance-team-159,Finance Team 159,Finance,Team,owner060@northbridge.example,2023-01-08,2024-09-26,154,153.5,17,33,False
+https://northbridge.sharepoint.example/sites/finance-team-160,Finance Team 160,Finance,Team,owner038@northbridge.example,2025-08-03,2026-11-22,223,937.6,13,116,False
+https://northbridge.sharepoint.example/sites/finance-communication-161,Finance Communication 161,Finance,Communication,owner056@northbridge.example,2021-09-08,2026-10-11,18,50.1,71,130,False
+https://northbridge.sharepoint.example/sites/marketing-team-162,Marketing Team 162,Marketing,Team,owner113@northbridge.example,2025-02-28,2026-11-29,14,37.3,388,244,False
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-163,Deal Advisory Communication 163,Deal Advisory,Communication,owner086@northbridge.example,2024-02-12,2026-08-02,135,256.8,15,141,False
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-164,Deal Advisory Communication 164,Deal Advisory,Communication,owner108@northbridge.example,2024-12-30,2026-10-19,7,4.3,777,59,False
+https://northbridge.sharepoint.example/sites/audit-team-165,Audit Team 165,Audit,Team,owner022@northbridge.example,2026-04-26,2026-04-26,1,3.2,25,105,False
+https://northbridge.sharepoint.example/sites/audit-team-166,Audit Team 166,Audit,Team,owner056@northbridge.example,2025-10-23,2026-10-24,220,923.6,0,63,False
+https://northbridge.sharepoint.example/sites/marketing-team-167,Marketing Team 167,Marketing,Team,owner035@northbridge.example,2023-09-17,2026-11-04,39,23.0,0,39,False
+https://northbridge.sharepoint.example/sites/audit-team-168,Audit Team 168,Audit,Team,owner036@northbridge.example,2021-05-25,2026-06-16,44,68.5,3,44,False
+https://northbridge.sharepoint.example/sites/advisory-team-169,Advisory Team 169,Advisory,Team,owner055@northbridge.example,2026-07-20,2026-11-05,82,295.8,215,147,False
+https://northbridge.sharepoint.example/sites/tax-project-170,Tax Project 170,Tax,Project,owner081@northbridge.example,2025-01-17,2025-01-17,38,154.6,25,232,False
+https://northbridge.sharepoint.example/sites/finance-team-171,Finance Team 171,Finance,Team,owner097@northbridge.example,2022-05-07,2026-11-18,113,221.7,1139,228,False
+https://northbridge.sharepoint.example/sites/risk-consulting-project-172,Risk Consulting Project 172,Risk Consulting,Project,owner057@northbridge.example,2024-05-24,2026-07-21,107,89.6,36,35,False
+https://northbridge.sharepoint.example/sites/tax-team-173,Tax Team 173,Tax,Team,owner034@northbridge.example,2021-08-12,2026-10-22,46,155.4,822,95,False
+https://northbridge.sharepoint.example/sites/deal-advisory-team-174,Deal Advisory Team 174,Deal Advisory,Team,owner064@northbridge.example,2020-12-22,2026-11-07,27,18.0,513,156,False
+https://northbridge.sharepoint.example/sites/tax-communication-175,Tax Communication 175,Tax,Communication,owner062@northbridge.example,2021-01-15,2026-11-10,808,745.3,847,56,False
+https://northbridge.sharepoint.example/sites/risk-consulting-team-176,Risk Consulting Team 176,Risk Consulting,Team,owner085@northbridge.example,2022-01-11,2026-11-25,29,101.9,1164,127,False
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,Deal Advisory Communication 177,Deal Advisory,Communication,owner084@northbridge.example,2025-12-10,2026-10-25,119,531.1,1362,245,False
+https://northbridge.sharepoint.example/sites/people-team-178,People Team 178,People,Team,owner092@northbridge.example,2024-01-24,2026-11-15,19,27.9,1213,92,True
+https://northbridge.sharepoint.example/sites/finance-team-179,Finance Team 179,Finance,Team,owner083@northbridge.example,2025-04-16,2026-10-24,30,52.1,444,193,False
+https://northbridge.sharepoint.example/sites/audit-team-180,Audit Team 180,Audit,Team,owner099@northbridge.example,2022-06-20,2026-07-31,7,12.9,6,80,False

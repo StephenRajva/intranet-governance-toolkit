@@ -1,0 +1,35 @@
+{
+  "department_team_site": {
+    "description": "Standard team site for a department: governed document libraries with required metadata",
+    "theme": "Northbridge Blue",
+    "libraries": [
+      {"name": "Policies and Procedures", "description": "Approved policies, procedures and SOPs",
+       "fields": [{"name": "DocType", "display": "Document Type", "type": "choice", "term_set": "doc_type", "required": true},
+                  {"name": "Confidentiality", "display": "Confidentiality", "type": "choice", "term_set": "confidentiality", "required": true},
+                  {"name": "ReviewDate", "display": "Next Review Date", "type": "DateTime", "required": true},
+                  {"name": "PolicyOwner", "display": "Policy Owner", "type": "User", "required": true}]},
+      {"name": "Templates", "description": "Firm-approved templates",
+       "fields": [{"name": "DocType", "display": "Document Type", "type": "choice", "term_set": "doc_type", "required": true},
+                  {"name": "Department", "display": "Department", "type": "choice", "term_set": "department", "required": true}]}
+    ],
+    "lists": [
+      {"name": "Site Requests", "description": "Requests raised to the site owners",
+       "fields": [{"name": "RequestType", "display": "Request Type", "type": "Text", "required": true},
+                  {"name": "Details", "display": "Details", "type": "Note", "required": false},
+                  {"name": "Resolved", "display": "Resolved", "type": "Boolean", "required": false}]}
+    ],
+    "nav_links": ["Policies and Procedures", "Templates", "Site Requests"]
+  },
+  "project_site": {
+    "description": "Client project workspace with confidentiality tagging",
+    "theme": "Northbridge Blue",
+    "libraries": [
+      {"name": "Project Documents", "description": "Working papers and deliverables",
+       "fields": [{"name": "DocType", "display": "Document Type", "type": "choice", "term_set": "doc_type", "required": true},
+                  {"name": "Confidentiality", "display": "Confidentiality", "type": "choice", "term_set": "confidentiality", "required": true},
+                  {"name": "ClientName", "display": "Client", "type": "Text", "required": true}]}
+    ],
+    "lists": [],
+    "nav_links": ["Project Documents"]
+  }
+}

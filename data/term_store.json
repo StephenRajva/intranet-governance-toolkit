@@ -1,0 +1,24 @@
+{
+  "doc_type": {
+    "required": true,
+    "terms": {
+      "Policy": ["policies"],
+      "Procedure": ["procedures", "sop", "standard operating procedure"],
+      "Template": ["templates"],
+      "Report": ["reports"],
+      "Proposal": ["pitch", "proposals"],
+      "Guide": ["how-to", "guidelines", "guidance"]
+    }
+  },
+  "department": {
+    "required": true,
+    "terms": {
+      "Audit": [], "Tax": [], "Advisory": [], "Risk Consulting": ["risk"], "Deal Advisory": ["deals"],
+      "People": ["hr", "human resources"], "Finance": [], "IT": ["technology"], "Marketing": ["brand"], "Legal": []
+    }
+  },
+  "confidentiality": {
+    "required": true,
+    "terms": {"Public": [], "Internal": [], "Confidential": [], "Highly Confidential": ["restricted"]}
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/sp/site-design-script-actions.schema.json",
+  "actions": [
+    {
+      "verb": "createSPList",
+      "listName": "Policies and Procedures",
+      "templateType": 101,
+      "subactions": [
+        {
+          "verb": "setDescription",
+          "description": "Approved policies, procedures and SOPs"
+        },
+        {
+          "verb": "addSPFieldXml",
+          "schemaXml": "<Field ID=\"{dcc19b2c-2b98-5243-af12-a15dcb793b7b}\" Type=\"Choice\" Name=\"DocType\" StaticName=\"DocType\" DisplayName=\"Document Type\" Required=\"TRUE\" Format=\"Dropdown\"><CHOICES><CHOICE>Policy</CHOICE><CHOICE>Procedure</CHOICE><CHOICE>Template</CHOICE><CHOICE>Report</CHOICE><CHOICE>Proposal</CHOICE><CHOICE>Guide</CHOICE></CHOICES></Field>"
+        },
+        {
+          "verb": "addSPFieldXml",
+          "schemaXml": "<Field ID=\"{b506a184-f11c-503d-ab2b-b31081410b66}\" Type=\"Choice\" Name=\"Confidentiality\" StaticName=\"Confidentiality\" DisplayName=\"Confidentiality\" Required=\"TRUE\" Format=\"Dropdown\"><CHOICES><CHOICE>Public</CHOICE><CHOICE>Internal</CHOICE><CHOICE>Confidential</CHOICE><CHOICE>Highly Confidential</CHOICE></CHOICES></Field>"
+        },
+        {
+          "verb": "addSPField",
+          "fieldType": "DateTime",
+          "displayName": "Next Review Date",
+          "internalName": "ReviewDate",
+          "isRequired": true,
+          "addToDefaultView": true
+        },
+        {
+          "verb": "addSPField",
+          "fieldType": "User",
+          "displayName": "Policy Owner",
+          "internalName": "PolicyOwner",
+          "isRequired": true,
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "verb": "createSPList",
+      "listName": "Templates",
+      "templateType": 101,
+      "subactions": [
+        {
+          "verb": "setDescription",
+          "description": "Firm-approved templates"
+        },
+        {
+          "verb": "addSPFieldXml",
+          "schemaXml": "<Field ID=\"{dcc19b2c-2b98-5243-af12-a15dcb793b7b}\" Type=\"Choice\" Name=\"DocType\" StaticName=\"DocType\" DisplayName=\"Document Type\" Required=\"TRUE\" Format=\"Dropdown\"><CHOICES><CHOICE>Policy</CHOICE><CHOICE>Procedure</CHOICE><CHOICE>Template</CHOICE><CHOICE>Report</CHOICE><CHOICE>Proposal</CHOICE><CHOICE>Guide</CHOICE></CHOICES></Field>"
+        },
+        {
+          "verb": "addSPFieldXml",
+          "schemaXml": "<Field ID=\"{d91c347a-e17c-59a8-9f86-58b27de35f44}\" Type=\"Choice\" Name=\"Department\" StaticName=\"Department\" DisplayName=\"Department\" Required=\"TRUE\" Format=\"Dropdown\"><CHOICES><CHOICE>Audit</CHOICE><CHOICE>Tax</CHOICE><CHOICE>Advisory</CHOICE><CHOICE>Risk Consulting</CHOICE><CHOICE>Deal Advisory</CHOICE><CHOICE>People</CHOICE><CHOICE>Finance</CHOICE><CHOICE>IT</CHOICE><CHOICE>Marketing</CHOICE><CHOICE>Legal</CHOICE></CHOICES></Field>"
+        }
+      ]
+    },
+    {
+      "verb": "createSPList",
+      "listName": "Site Requests",
+      "templateType": 100,
+      "subactions": [
+        {
+          "verb": "setDescription",
+          "description": "Requests raised to the site owners"
+        },
+        {
+          "verb": "addSPField",
+          "fieldType": "Text",
+          "displayName": "Request Type",
+          "internalName": "RequestType",
+          "isRequired": true,
+          "addToDefaultView": true
+        },
+        {
+          "verb": "addSPField",
+          "fieldType": "Note",
+          "displayName": "Details",
+          "internalName": "Details",
+          "isRequired": false,
+          "addToDefaultView": true
+        },
+        {
+          "verb": "addSPField",
+          "fieldType": "Boolean",
+          "displayName": "Resolved",
+          "internalName": "Resolved",
+          "isRequired": false,
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "verb": "addNavLink",
+      "url": "/Policies%20and%20Procedures",
+      "displayName": "Policies and Procedures",
+      "isWebRelative": true
+    },
+    {
+      "verb": "addNavLink",
+      "url": "/Templates",
+      "displayName": "Templates",
+      "isWebRelative": true
+    },
+    {
+      "verb": "addNavLink",
+      "url": "/Lists/Site%20Requests",
+      "displayName": "Site Requests",
+      "isWebRelative": true
+    },
+    {
+      "verb": "setRegionalSettings",
+      "timeZone": 23,
+      "locale": 16393,
+      "sortOrder": 25,
+      "hourFormat": "24"
+    },
+    {
+      "verb": "applyTheme",
+      "themeName": "Northbridge Blue"
+    }
+  ],
+  "bindata": {},
+  "version": 1
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/sp/site-design-script-actions.schema.json",
+  "actions": [
+    {
+      "verb": "createSPList",
+      "listName": "Project Documents",
+      "templateType": 101,
+      "subactions": [
+        {
+          "verb": "setDescription",
+          "description": "Working papers and deliverables"
+        },
+        {
+          "verb": "addSPFieldXml",
+          "schemaXml": "<Field ID=\"{dcc19b2c-2b98-5243-af12-a15dcb793b7b}\" Type=\"Choice\" Name=\"DocType\" StaticName=\"DocType\" DisplayName=\"Document Type\" Required=\"TRUE\" Format=\"Dropdown\"><CHOICES><CHOICE>Policy</CHOICE><CHOICE>Procedure</CHOICE><CHOICE>Template</CHOICE><CHOICE>Report</CHOICE><CHOICE>Proposal</CHOICE><CHOICE>Guide</CHOICE></CHOICES></Field>"
+        },
+        {
+          "verb": "addSPFieldXml",
+          "schemaXml": "<Field ID=\"{b506a184-f11c-503d-ab2b-b31081410b66}\" Type=\"Choice\" Name=\"Confidentiality\" StaticName=\"Confidentiality\" DisplayName=\"Confidentiality\" Required=\"TRUE\" Format=\"Dropdown\"><CHOICES><CHOICE>Public</CHOICE><CHOICE>Internal</CHOICE><CHOICE>Confidential</CHOICE><CHOICE>Highly Confidential</CHOICE></CHOICES></Field>"
+        },
+        {
+          "verb": "addSPField",
+          "fieldType": "Text",
+          "displayName": "Client",
+          "internalName": "ClientName",
+          "isRequired": true,
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "verb": "addNavLink",
+      "url": "/Project%20Documents",
+      "displayName": "Project Documents",
+      "isWebRelative": true
+    },
+    {
+      "verb": "setRegionalSettings",
+      "timeZone": 23,
+      "locale": 16393,
+      "sortOrder": 25,
+      "hourFormat": "24"
+    },
+    {
+      "verb": "applyTheme",
+      "themeName": "Northbridge Blue"
+    }
+  ],
+  "bindata": {},
+  "version": 1
+}

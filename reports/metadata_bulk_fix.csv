@@ -1,0 +1,1352 @@
+site_url,file_name,field,current_value,issue,suggested_value,auto_fixable
+https://northbridge.sharepoint.example/sites/advisory-team-032,Audit Methodology Template - Copy.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Audit Methodology Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Timesheets Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Client Acceptance Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/audit-project-061,Travel Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-project-136,Audit Methodology Report - Copy.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-communication-150,Brand Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Leave Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-communication-108,Client Acceptance Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-project-157,Client Acceptance Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-047,Expenses Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-137,Timesheets Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Tax Update Procedure FINAL.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Audit Methodology Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-communication-152,Timesheets Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Data Protection Template - Copy.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-042,It Security Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-project-113,Engagement Letter Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Tax Update Template - Copy.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Template (1).docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Risk Assessment Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-018,Risk Assessment Proposal - Copy.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Travel Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Onboarding Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-team-020,Learning Report (1).docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-109,Risk Assessment Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-036,Audit Methodology Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Engagement Letter Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Travel Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-062,Expenses Template - Copy.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Client Acceptance Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-139,It Security Policy - Copy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,It Security Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Audit Methodology Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Brand Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-173,Engagement Letter Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Engagement Letter Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,It Security Policy v2.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Onboarding Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Client Acceptance Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-team-073,Data Protection Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Brand Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-communication-082,Leave Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Tax Update Procedure - Copy.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Tax Update Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-047,Risk Assessment Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-089,Tax Update Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Learning Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Risk Assessment Policy (1).docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,It Security Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Onboarding Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-communication-147,Brand Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-055,Risk Assessment Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Expenses Proposal (1).docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-164,Timesheets Template FINAL.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-project-157,Leave Policy FINAL.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-073,Engagement Letter Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-022,Onboarding Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-052,Data Protection Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-project-157,Tax Update Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-102,Travel Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Travel Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Audit Methodology Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-project-009,Onboarding Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Learning Procedure v2.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Expenses Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-135,Learning Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-115,Brand Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Timesheets Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-111,Brand Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Tax Update Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-002,Tax Update Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-team-064,Travel Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-036,Travel Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-005,Brand Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Tax Update Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-team-026,Expenses Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-159,Tax Update Proposal (1).docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Audit Methodology Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-project-061,Expenses Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-081,It Security Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Report (1).docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Audit Methodology Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Data Protection Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Timesheets Template v2.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Engagement Letter Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-project-157,Timesheets Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-163,Travel Guide (1).docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,Timesheets Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,It Security Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-148,It Security Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-163,Leave Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Leave Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,It Security Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Expenses Template v2.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-112,Learning Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Leave Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Audit Methodology Procedure v2.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-140,Data Protection Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Client Acceptance Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Engagement Letter Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Onboarding Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Engagement Letter Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Timesheets Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,Onboarding Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Travel Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Risk Assessment Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Timesheets Template v2.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Travel Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Data Protection Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-project-157,Onboarding Guide (1).docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Tax Update Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Audit Methodology Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Leave Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Onboarding Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Travel Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-035,Data Protection Procedure (1).docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-team-115,Leave Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-116,Onboarding Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-035,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Tax Update Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Audit Methodology Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Expenses Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Brand Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Expenses Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/it-team-158,Timesheets Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Onboarding Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,It Security Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Audit Methodology Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Audit Methodology Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-073,Timesheets Policy (1).docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-116,Audit Methodology Template FINAL.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-095,Audit Methodology Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-team-016,Learning Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Engagement Letter Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Client Acceptance Guide - Copy.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Data Protection Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Leave Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-132,Onboarding Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/people-team-056,Tax Update Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-team-064,Onboarding Procedure v2.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-team-040,Learning Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-110,Onboarding Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-172,Travel Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,It Security Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Learning Policy (1).docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Travel Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Data Protection Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Timesheets Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-project-009,Onboarding Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Risk Assessment Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Audit Methodology Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-006,Tax Update Policy - Copy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/finance-team-159,Leave Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Leave Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-159,Risk Assessment Policy (1).docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-069,It Security Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/people-team-064,Travel Guide - Copy.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Learning Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Brand Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,Data Protection Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Tax Update Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-project-009,Audit Methodology Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Learning Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Timesheets Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Brand Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Risk Assessment Template (1).docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Onboarding Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-101,Travel Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-109,Leave Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-project-157,Data Protection Template FINAL.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Travel Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Brand Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Tax Update Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Timesheets Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Audit Methodology Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-080,Timesheets Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Travel Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Travel Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Data Protection Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,It Security Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Learning Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Data Protection Procedure v2.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Tax Update Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Travel Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-project-157,Expenses Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-062,Risk Assessment Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-project-063,Brand Proposal (1).docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Risk Assessment Template FINAL.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Leave Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-057,It Security Procedure v2.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-109,Tax Update Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-142,Engagement Letter Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-102,Learning Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-107,Leave Proposal FINAL.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Data Protection Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Expenses Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/finance-team-050,Travel Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Tax Update Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Onboarding Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Audit Methodology Procedure FINAL.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-team-110,Leave Procedure v2.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Tax Update Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Tax Update Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-073,Timesheets Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-088,Expenses Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-036,Audit Methodology Policy v2.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-158,Learning Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Timesheets Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Expenses Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-139,Timesheets Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-168,Travel Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-team-008,Leave Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-163,Expenses Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Expenses Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-135,Client Acceptance Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Onboarding Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-003,Audit Methodology Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-084,Expenses Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-048,Expenses Proposal - Copy.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Risk Assessment Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Audit Methodology Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Data Protection Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Travel Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Brand Template v2.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Engagement Letter Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Risk Assessment Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Audit Methodology Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Learning Guide (1).docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Tax Update Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Expenses Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-105,Timesheets Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Risk Assessment Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Risk Assessment Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-team-126,Expenses Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Expenses Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-project-157,Client Acceptance Policy FINAL.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Learning Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Leave Template - Copy.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Engagement Letter Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,Timesheets Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Engagement Letter Proposal FINAL.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-101,Tax Update Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/people-team-110,Learning Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-179,Brand Policy FINAL.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Tax Update Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Travel Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Brand Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Tax Update Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Risk Assessment Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Tax Update Procedure v2.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Engagement Letter Guide - Copy.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-111,Brand Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-159,Leave Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-088,Travel Template - Copy.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-133,It Security Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Leave Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Data Protection Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Timesheets Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Data Protection Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-communication-039,Client Acceptance Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Timesheets Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Engagement Letter Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-022,Timesheets Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-088,Brand Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Risk Assessment Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Expenses Procedure (1).docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-059,Timesheets Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Client Acceptance Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Onboarding Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/audit-project-029,Audit Methodology Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-010,Risk Assessment Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-059,Client Acceptance Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Tax Update Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Data Protection Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,It Security Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Expenses Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Data Protection Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-135,Learning Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Risk Assessment Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Expenses Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Tax Update Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-team-115,Travel Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-115,Learning Report FINAL.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-034,Expenses Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-050,Tax Update Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-081,Risk Assessment Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Travel Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Audit Methodology Guide - Copy.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-110,Leave Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-126,Onboarding Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Timesheets Procedure v2.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-project-157,Travel Proposal - Copy.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,It Security Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-team-110,Audit Methodology Procedure FINAL.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Audit Methodology Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Travel Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Learning Proposal FINAL.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Travel Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Timesheets Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Learning Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-103,It Security Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-120,It Security Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Engagement Letter Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-135,Data Protection Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-095,Leave Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Leave Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Client Acceptance Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-communication-082,Timesheets Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-109,It Security Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-139,It Security Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Data Protection Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Brand Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Travel Guide - Copy.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Leave Procedure v2.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-080,Client Acceptance Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Brand Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-project-118,Brand Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-020,Brand Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-project-157,Brand Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Risk Assessment Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Learning Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Client Acceptance Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-005,Risk Assessment Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-team-050,Leave Proposal - Copy.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Leave Policy - Copy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-team-115,Tax Update Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-communication-043,Expenses Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-communication-108,Audit Methodology Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-project-127,It Security Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Client Acceptance Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-project-094,Engagement Letter Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Onboarding Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-005,It Security Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-042,Client Acceptance Guide - Copy.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,It Security Policy v2.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Expenses Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-050,Learning Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-109,Engagement Letter Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,It Security Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Engagement Letter Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Data Protection Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Audit Methodology Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Learning Template - Copy.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Risk Assessment Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,It Security Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-team-115,Client Acceptance Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Risk Assessment Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Expenses Policy FINAL.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Leave Policy (1).docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Leave Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Audit Methodology Procedure FINAL.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-project-094,Onboarding Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-035,It Security Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-044,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Client Acceptance Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-team-064,Timesheets Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/finance-team-171,It Security Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Travel Report (1).docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-156,Expenses Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-095,Audit Methodology Template FINAL.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/it-communication-021,Expenses Procedure v2.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-022,It Security Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Travel Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Travel Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,It Security Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Learning Policy (1).docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Onboarding Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-project-061,Client Acceptance Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-086,Risk Assessment Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-project-019,Leave Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Audit Methodology Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/it-team-140,Audit Methodology Guide v2.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Travel Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-team-026,Onboarding Template (1).docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-team-110,Expenses Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,It Security Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Brand Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Timesheets Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,It Security Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-project-094,Risk Assessment Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Travel Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Client Acceptance Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-036,Risk Assessment Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-project-019,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Engagement Letter Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Timesheets Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-022,Learning Guide - Copy.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Tax Update Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Audit Methodology Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-133,Travel Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Brand Procedure FINAL.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-107,Expenses Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-105,Risk Assessment Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Brand Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,It Security Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Client Acceptance Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-131,Data Protection Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-communication-143,Engagement Letter Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/it-project-157,It Security Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Onboarding Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Expenses Proposal FINAL.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-036,Tax Update Template v2.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Expenses Guide v2.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Travel Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Travel Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-project-157,Expenses Guide v2.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Expenses Proposal v2.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Client Acceptance Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,It Security Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Onboarding Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-communication-082,Risk Assessment Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-109,Leave Policy FINAL.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Data Protection Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-026,Travel Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Leave Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Client Acceptance Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Client Acceptance Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Travel Proposal (1).docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Engagement Letter Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-154,Engagement Letter Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Timesheets Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Onboarding Template FINAL.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Expenses Policy (1).docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Risk Assessment Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Risk Assessment Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,It Security Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Data Protection Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Brand Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,It Security Proposal (1).docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,Expenses Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Travel Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Timesheets Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-110,Risk Assessment Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Timesheets Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Data Protection Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-048,Travel Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-137,Client Acceptance Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-059,Learning Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-102,Expenses Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Onboarding Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-158,Engagement Letter Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-141,Brand Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Learning Report FINAL.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Engagement Letter Procedure v2.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-084,Brand Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Tax Update Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,It Security Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-035,Audit Methodology Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Tax Update Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Leave Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-team-140,Tax Update Guide v2.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-055,Risk Assessment Proposal - Copy.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Leave Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-041,It Security Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Brand Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Data Protection Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Client Acceptance Report FINAL.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Client Acceptance Guide FINAL.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-026,Tax Update Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Travel Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-040,It Security Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Brand Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,Travel Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Timesheets Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-103,Onboarding Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Risk Assessment Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Leave Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Tax Update Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-103,Risk Assessment Proposal - Copy.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Data Protection Proposal - Copy.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-project-144,It Security Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Learning Policy - Copy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/it-communication-021,Brand Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-167,Onboarding Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-173,Tax Update Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-communication-161,Timesheets Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Data Protection Procedure v2.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-112,Learning Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/people-team-056,Learning Guide v2.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-086,Risk Assessment Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Onboarding Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-102,Timesheets Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-002,Travel Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-048,Travel Policy - Copy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/people-project-113,Onboarding Procedure v2.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Risk Assessment Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Learning Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Data Protection Proposal - Copy.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Tax Update Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Timesheets Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-project-157,Expenses Template - Copy.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-074,It Security Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Leave Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Brand Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Travel Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Audit Methodology Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-074,It Security Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Brand Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/people-team-115,Leave Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Timesheets Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-048,Tax Update Proposal (1).docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Data Protection Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Engagement Letter Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Engagement Letter Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-156,Timesheets Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Client Acceptance Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-159,Timesheets Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-110,It Security Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Tax Update Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Risk Assessment Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-project-069,It Security Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-communication-021,Engagement Letter Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-030,Brand Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,It Security Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Timesheets Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Timesheets Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Travel Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Brand Guide v2.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Learning Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-133,Risk Assessment Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Onboarding Procedure v2.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Onboarding Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Audit Methodology Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Travel Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-111,Leave Template FINAL.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Engagement Letter Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Leave Proposal - Copy.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-066,Risk Assessment Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-173,Tax Update Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/it-communication-021,Audit Methodology Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Audit Methodology Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-project-157,It Security Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-030,Engagement Letter Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Timesheets Procedure v2.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-communication-043,Data Protection Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-communication-108,Data Protection Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-055,Data Protection Template FINAL.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Data Protection Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-109,Engagement Letter Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Learning Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-communication-039,Learning Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-151,It Security Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Timesheets Procedure - Copy.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-008,Leave Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Onboarding Guide v2.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-communication-119,Learning Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Travel Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Risk Assessment Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-074,Data Protection Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Data Protection Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-project-094,Data Protection Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Expenses Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Audit Methodology Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Data Protection Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-148,Brand Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-126,Tax Update Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-048,Engagement Letter Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Engagement Letter Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-154,Onboarding Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Engagement Letter Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Leave Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Engagement Letter Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Expenses Guide FINAL.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Risk Assessment Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Leave Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-139,Brand Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-107,Travel Proposal (1).docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Engagement Letter Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Audit Methodology Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-communication-058,Brand Template v2.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-006,Onboarding Guide FINAL.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-communication-082,Brand Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Timesheets Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-communication-111,Risk Assessment Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Audit Methodology Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-communication-111,Onboarding Template FINAL.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Audit Methodology Procedure - Copy.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-030,Timesheets Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Leave Guide - Copy.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-167,Travel Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Travel Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-084,Engagement Letter Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Tax Update Template - Copy.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,It Security Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Expenses Proposal FINAL.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-project-009,Tax Update Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-044,Timesheets Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Brand Report FINAL.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Learning Proposal FINAL.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Learning Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Data Protection Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Data Protection Policy - Copy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Timesheets Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-088,Engagement Letter Procedure - Copy.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-111,Leave Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-project-157,Tax Update Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Risk Assessment Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,It Security Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,Leave Procedure (1).docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Expenses Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-158,Client Acceptance Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-project-118,Onboarding Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/people-team-064,It Security Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-022,Expenses Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Travel Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Brand Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,Data Protection Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Expenses Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Brand Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Tax Update Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-105,Client Acceptance Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Brand Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Client Acceptance Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Risk Assessment Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-115,Audit Methodology Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Tax Update Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Client Acceptance Procedure FINAL.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Risk Assessment Policy - Copy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-154,Timesheets Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-072,Leave Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Travel Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-176,Onboarding Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-169,Leave Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-141,Engagement Letter Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Tax Update Guide (1).docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-035,Engagement Letter Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Client Acceptance Procedure FINAL.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Client Acceptance Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Learning Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-communication-058,Client Acceptance Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Engagement Letter Policy v2.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-135,Leave Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Risk Assessment Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-project-145,Risk Assessment Policy (1).docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,It Security Policy v2.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-158,Tax Update Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Travel Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-126,Engagement Letter Proposal v2.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Data Protection Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Engagement Letter Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Data Protection Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Risk Assessment Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Data Protection Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Client Acceptance Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Brand Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-project-029,Brand Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-team-148,Learning Policy - Copy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Tax Update Report FINAL.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,It Security Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-064,Client Acceptance Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/it-team-035,Travel Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Onboarding Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-077,Engagement Letter Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Tax Update Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Audit Methodology Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,It Security Procedure v2.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Timesheets Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-116,Data Protection Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Travel Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-041,Learning Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Timesheets Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-163,Brand Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Risk Assessment Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Audit Methodology Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-project-157,Travel Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Brand Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Audit Methodology Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Onboarding Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Learning Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/people-project-113,Client Acceptance Template - Copy.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-project-029,It Security Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-174,Timesheets Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-144,Brand Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-007,It Security Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-102,Learning Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Engagement Letter Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-071,Risk Assessment Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Travel Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-072,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Risk Assessment Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Client Acceptance Guide - Copy.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-022,Tax Update Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-team-110,Client Acceptance Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,It Security Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-111,Learning Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-095,Leave Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-107,Audit Methodology Procedure (1).docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-047,Risk Assessment Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-team-110,It Security Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Tax Update Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Onboarding Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Risk Assessment Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Tax Update Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Audit Methodology Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Timesheets Procedure (1).docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-135,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-team-159,Learning Policy - Copy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Tax Update Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-111,Engagement Letter Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-137,Brand Procedure FINAL.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Tax Update Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-173,Leave Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Leave Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Timesheets Guide - Copy.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-005,Data Protection Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Engagement Letter Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/it-team-109,It Security Report FINAL.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Learning Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-109,Expenses Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-168,Travel Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-140,Onboarding Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Engagement Letter Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Risk Assessment Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-team-059,Data Protection Proposal - Copy.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Data Protection Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Engagement Letter Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Client Acceptance Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Travel Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Learning Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Expenses Report (1).docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-024,Tax Update Policy - Copy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-005,Audit Methodology Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Audit Methodology Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-048,Onboarding Guide FINAL.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Timesheets Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,It Security Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-042,Travel Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,It Security Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-137,Expenses Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-project-029,Brand Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Engagement Letter Guide - Copy.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-communication-058,Risk Assessment Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-055,Timesheets Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-171,It Security Template FINAL.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,It Security Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-022,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,Travel Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Travel Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Tax Update Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Risk Assessment Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-055,Client Acceptance Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Onboarding Procedure - Copy.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-169,Learning Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/people-team-110,Travel Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-081,Client Acceptance Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Learning Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-073,Leave Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Timesheets Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Risk Assessment Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Timesheets Procedure FINAL.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Risk Assessment Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Travel Report (1).docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Onboarding Proposal - Copy.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/people-team-115,It Security Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/finance-communication-150,Engagement Letter Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-communication-015,Brand Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-109,Data Protection Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Tax Update Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-126,Expenses Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Leave Proposal - Copy.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Timesheets Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Timesheets Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-project-145,Leave Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Tax Update Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-135,Learning Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-106,Travel Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Audit Methodology Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-179,Expenses Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Audit Methodology Procedure v2.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-project-144,Risk Assessment Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-project-157,Timesheets Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Learning Policy FINAL.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,It Security Template - Copy.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Engagement Letter Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Engagement Letter Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-project-170,Brand Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-communication-013,Data Protection Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-109,Travel Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Learning Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-team-034,Data Protection Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Client Acceptance Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Onboarding Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Travel Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-137,Data Protection Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Engagement Letter Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-project-029,Travel Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,It Security Guide v2.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-140,Expenses Guide v2.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Audit Methodology Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-136,Brand Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,Risk Assessment Procedure (1).docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-team-115,Data Protection Guide v2.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Learning Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-101,It Security Proposal FINAL.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Timesheets Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-080,Brand Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-115,Learning Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-communication-013,Tax Update Procedure FINAL.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Learning Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Tax Update Policy - Copy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-072,Travel Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Engagement Letter Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Expenses Report FINAL.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-024,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Travel Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-006,Audit Methodology Template (1).docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-team-115,Audit Methodology Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-communication-058,Expenses Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Leave Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-055,Audit Methodology Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Onboarding Report FINAL.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Guide FINAL.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-project-157,Learning Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Onboarding Procedure (1).docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Risk Assessment Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/people-team-115,Tax Update Template - Copy.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Engagement Letter Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-team-158,Data Protection Guide v2.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Travel Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Travel Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Tax Update Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-002,Leave Policy - Copy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/finance-team-171,Brand Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Onboarding Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-088,It Security Procedure FINAL.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Timesheets Policy v2.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Data Protection Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Brand Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-project-063,Risk Assessment Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Tax Update Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-096,Audit Methodology Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Client Acceptance Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Tax Update Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,It Security Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Timesheets Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-013,Learning Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-project-170,It Security Guide FINAL.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Travel Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Expenses Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-002,Tax Update Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Brand Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-115,Client Acceptance Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Audit Methodology Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-project-019,It Security Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Onboarding Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Client Acceptance Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Leave Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Tax Update Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Onboarding Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Learning Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-095,Data Protection Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Brand Proposal - Copy.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Onboarding Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Timesheets Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-010,Leave Policy (1).docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Brand Template v2.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Tax Update Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Timesheets Template FINAL.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Client Acceptance Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Tax Update Template (1).docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-047,Engagement Letter Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-project-061,Travel Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Tax Update Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,Onboarding Procedure v2.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Tax Update Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-communication-082,Engagement Letter Proposal (1).docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Leave Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Data Protection Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Leave Policy - Copy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Onboarding Policy (1).docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-081,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-team-010,Brand Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-114,Risk Assessment Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-027,Data Protection Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-005,It Security Procedure FINAL.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-project-094,Onboarding Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Timesheets Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Learning Policy FINAL.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Onboarding Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Client Acceptance Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Onboarding Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-103,Brand Proposal (1).docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-project-118,It Security Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-158,Timesheets Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-112,Leave Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Risk Assessment Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-103,Learning Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Risk Assessment Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Timesheets Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-116,Audit Methodology Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Onboarding Guide v2.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Data Protection Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-171,Learning Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-004,It Security Policy - Copy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-137,Brand Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Learning Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Brand Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-158,Risk Assessment Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-159,Client Acceptance Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Risk Assessment Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-135,Engagement Letter Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-080,Leave Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Travel Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Expenses Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Client Acceptance Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-044,Onboarding Guide FINAL.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Learning Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Learning Template FINAL.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-042,Audit Methodology Guide FINAL.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Brand Template FINAL.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-149,Onboarding Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-105,It Security Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-154,Brand Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Learning Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Brand Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-project-029,Client Acceptance Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Leave Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Expenses Report - Copy.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-004,Learning Guide FINAL.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-035,Engagement Letter Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Data Protection Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-148,Audit Methodology Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Client Acceptance Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,Audit Methodology Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Leave Policy v2.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-120,It Security Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-team-109,Timesheets Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-139,Onboarding Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Onboarding Procedure FINAL.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Leave Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Client Acceptance Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-team-040,Learning Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Expenses Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-124,Data Protection Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-communication-150,Travel Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Audit Methodology Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-project-144,Engagement Letter Report - Copy.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,It Security Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-153,Onboarding Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-156,Audit Methodology Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-137,Travel Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-171,Onboarding Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-team-125,Leave Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Brand Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-project-118,Tax Update Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-041,Leave Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-069,It Security Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-115,Tax Update Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Audit Methodology Procedure (1).docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,It Security Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Data Protection Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Risk Assessment Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Travel Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Brand Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Timesheets Policy - Copy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-080,Expenses Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Client Acceptance Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-149,Engagement Letter Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-communication-082,Learning Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Data Protection Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-team-158,Learning Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Travel Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-team-084,Expenses Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Audit Methodology Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Data Protection Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Risk Assessment Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-communication-152,Onboarding Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-project-157,Brand Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-022,Audit Methodology Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-114,Brand Policy - Copy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Onboarding Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Brand Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-144,It Security Procedure (1).docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Leave Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-project-070,Learning Template (1).docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Expenses Template - Copy.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Tax Update Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-communication-021,Client Acceptance Report FINAL.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-030,Travel Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-081,Client Acceptance Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Risk Assessment Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-095,Audit Methodology Report (1).docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Brand Guide - Copy.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-communication-021,Data Protection Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-project-094,Risk Assessment Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Timesheets Template v2.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-005,Leave Procedure FINAL.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-team-081,Leave Procedure (1).docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Tax Update Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-project-061,Client Acceptance Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-140,Learning Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-communication-021,Brand Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-044,Learning Guide v2.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Engagement Letter Procedure - Copy.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-109,Risk Assessment Proposal FINAL.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Travel Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-project-127,It Security Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Tax Update Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-024,Client Acceptance Report FINAL.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-169,Travel Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Timesheets Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-011,It Security Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Client Acceptance Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Engagement Letter Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-047,Brand Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-project-070,Data Protection Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-163,Learning Template FINAL.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-114,Brand Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Timesheets Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-120,Leave Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Onboarding Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Expenses Report FINAL.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Timesheets Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-167,Onboarding Template v2.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Risk Assessment Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Data Protection Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Expenses Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Audit Methodology Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-116,Brand Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Expenses Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Leave Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-042,Onboarding Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Expenses Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Client Acceptance Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Client Acceptance Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-team-115,Tax Update Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Learning Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-communication-119,Timesheets Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Travel Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Onboarding Template (1).docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Audit Methodology Report (1).docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-002,Brand Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Onboarding Guide - Copy.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Learning Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Client Acceptance Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Expenses Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Data Protection Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-047,Tax Update Template - Copy.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Engagement Letter Report - Copy.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Leave Policy (1).docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Engagement Letter Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-044,Learning Guide (1).docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-072,It Security Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Data Protection Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-030,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Engagement Letter Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Learning Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/audit-communication-082,Tax Update Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-109,Leave Policy - Copy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/finance-communication-150,Data Protection Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Data Protection Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-communication-102,Learning Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Expenses Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/audit-team-168,Data Protection Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-139,It Security Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Engagement Letter Procedure FINAL.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Leave Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Client Acceptance Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Onboarding Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-140,Data Protection Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Expenses Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-140,Travel Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-101,Onboarding Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-002,Onboarding Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-005,Expenses Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-project-157,Data Protection Proposal v2.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-106,Tax Update Template FINAL.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Tax Update Template v2.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-065,Onboarding Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Expenses Template FINAL.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Data Protection Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Data Protection Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Tax Update Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Client Acceptance Template - Copy.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/marketing-communication-058,Risk Assessment Guide - Copy.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-115,Leave Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-076,Brand Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-132,Client Acceptance Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,It Security Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-109,Client Acceptance Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-010,Risk Assessment Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Data Protection Policy FINAL.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Leave Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Brand Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Timesheets Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-005,Onboarding Policy (1).docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-144,Risk Assessment Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Onboarding Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Travel Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Timesheets Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Learning Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-042,Onboarding Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Leave Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-059,Onboarding Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-042,Data Protection Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Onboarding Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Client Acceptance Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-team-109,Client Acceptance Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Onboarding Guide (1).docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Timesheets Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-153,Onboarding Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Expenses Procedure FINAL.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Engagement Letter Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Engagement Letter Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-project-136,Data Protection Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-121,It Security Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Audit Methodology Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,It Security Policy (1).docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Audit Methodology Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-062,Onboarding Template (1).docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Expenses Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-106,Data Protection Template FINAL.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-153,Engagement Letter Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-069,It Security Procedure v2.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-team-081,Brand Template - Copy.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Data Protection Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-team-096,It Security Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Leave Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-102,Tax Update Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Client Acceptance Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Risk Assessment Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Travel Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Client Acceptance Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Timesheets Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-176,Engagement Letter Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Data Protection Proposal v2.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Data Protection Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-communication-129,Data Protection Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/it-communication-021,Leave Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-139,Tax Update Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-032,Audit Methodology Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,It Security Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-002,Risk Assessment Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-project-113,Data Protection Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/finance-team-159,Brand Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Leave Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-149,Brand Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Brand Policy (1).docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-080,Audit Methodology Report - Copy.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-095,Leave Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-team-159,It Security Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Risk Assessment Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-080,Tax Update Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-team-035,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Travel Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-130,Client Acceptance Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-136,Risk Assessment Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Brand Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/it-project-157,Client Acceptance Template - Copy.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Tax Update Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Onboarding Proposal - Copy.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-team-132,Client Acceptance Guide v2.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-081,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Audit Methodology Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-044,Onboarding Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-project-123,Learning Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-144,Tax Update Guide FINAL.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Data Protection Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Learning Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Travel Proposal (1).docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Brand Procedure - Copy.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-project-094,Leave Guide - Copy.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-053,It Security Policy - Copy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Leave Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-171,Audit Methodology Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-006,Audit Methodology Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Audit Methodology Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Onboarding Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Tax Update Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-163,Client Acceptance Policy FINAL.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-106,Audit Methodology Policy - Copy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Audit Methodology Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/finance-team-112,Engagement Letter Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Brand Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-communication-108,Risk Assessment Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,It Security Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-project-025,Engagement Letter Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Risk Assessment Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-030,Audit Methodology Report - Copy.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,Tax Update Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,It Security Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Leave Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-106,Learning Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Learning Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-project-170,Risk Assessment Policy (1).docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-072,Risk Assessment Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-106,Audit Methodology Proposal v2.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/finance-team-112,Onboarding Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Expenses Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-166,It Security Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-communication-015,Data Protection Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Learning Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/advisory-team-048,Leave Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Leave Template v2.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Data Protection Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Travel Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-project-157,It Security Procedure FINAL.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Tax Update Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-090,Leave Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Learning Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Client Acceptance Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Risk Assessment Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-160,Learning Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-project-157,Audit Methodology Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-114,Learning Policy - Copy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-146,Timesheets Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-team-007,It Security Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-project-127,Expenses Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-149,Leave Policy v2.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,It Security Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Client Acceptance Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Onboarding Procedure - Copy.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/audit-team-126,Timesheets Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-002,Travel Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Learning Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/people-communication-147,Tax Update Procedure FINAL.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-111,It Security Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/it-communication-021,Client Acceptance Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Engagement Letter Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/it-project-157,Timesheets Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-team-042,Engagement Letter Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-team-139,Client Acceptance Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Travel Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-team-151,Risk Assessment Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-080,Expenses Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Audit Methodology Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-137,Client Acceptance Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-011,Leave Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-141,Brand Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Brand Policy v2.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-069,Engagement Letter Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/finance-team-112,Audit Methodology Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-project-063,Leave Template (1).docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/people-team-064,Learning Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-148,Data Protection Report FINAL.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Timesheets Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Timesheets Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Tax Update Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,Travel Proposal - Copy.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-074,Learning Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Leave Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Tax Update Report (1).docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/legal-team-139,Brand Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-133,Engagement Letter Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Onboarding Report v2.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-project-157,Learning Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-100,Engagement Letter Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Risk Assessment Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-073,Data Protection Guide.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-project-113,Client Acceptance Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/legal-project-136,Expenses Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Data Protection Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-communication-051,Engagement Letter Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-062,Risk Assessment Guide (1).docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/legal-project-144,Learning Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-team-091,Brand Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/it-team-035,Leave Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Onboarding Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-communication-023,Timesheets Procedure (1).docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Leave Report v2.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-047,It Security Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Travel Policy (1).docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-006,Brand Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/advisory-team-048,Leave Template v2.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/legal-team-033,Travel Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-045,Learning Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-177,Leave Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/advisory-team-149,Data Protection Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-project-070,It Security Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/marketing-communication-085,Brand Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/audit-project-061,Expenses Guide (1).docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/people-project-063,Learning Procedure (1).docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Audit Methodology Template (1).docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Brand Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-project-070,Client Acceptance Report FINAL.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-122,Timesheets Report - Copy.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-083,Audit Methodology Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/it-team-137,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Learning Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/people-team-115,Learning Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Travel Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/people-project-113,Tax Update Policy.docx,doc_type,policy,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/it-team-105,It Security Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/legal-communication-108,Learning Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Audit Methodology Proposal v2.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Leave Template.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-project-094,Expenses Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Brand Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-135,Risk Assessment Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-087,Brand Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Timesheets Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/risk-consulting-project-001,Client Acceptance Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/audit-team-073,Audit Methodology Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-166,Client Acceptance Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/finance-team-008,Client Acceptance Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-163,Brand Policy.docx,doc_type,Polcy,fuzzy,Policy,True
+https://northbridge.sharepoint.example/sites/it-communication-021,It Security Guide - Copy.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/finance-team-092,Onboarding Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/marketing-team-114,Onboarding Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/deal-advisory-project-101,Leave Policy (1).docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/marketing-team-093,Brand Proposal FINAL.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-team-121,Tax Update Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/advisory-team-169,Engagement Letter Template.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/legal-project-144,Risk Assessment Procedure.docx,doc_type,Procedures,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/legal-team-034,Onboarding Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/audit-team-165,Risk Assessment Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Client Acceptance Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-049,It Security Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/marketing-project-117,Onboarding Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/advisory-communication-102,Data Protection Procedure.docx,doc_type,SOP,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/risk-consulting-team-074,Travel Guide - Copy.docx,doc_type,guide,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Leave Guide.docx,doc_type,How-to,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/risk-consulting-communication-106,It Security Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Engagement Letter Template v2.docx,doc_type,template,synonym,Template,True
+https://northbridge.sharepoint.example/sites/tax-team-053,Client Acceptance Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/tax-team-134,Data Protection Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/people-project-063,Onboarding Proposal.docx,doc_type,proposal,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/audit-project-061,Learning Template v2.docx,doc_type,Templates,synonym,Template,True
+https://northbridge.sharepoint.example/sites/marketing-project-070,Risk Assessment Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/deal-advisory-team-046,Data Protection Proposal.docx,doc_type,Pitch,synonym,Proposal,True
+https://northbridge.sharepoint.example/sites/advisory-team-067,Timesheets Report - Copy.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/tax-team-054,Brand Procedure.docx,doc_type,procedure,synonym,Procedure,True
+https://northbridge.sharepoint.example/sites/deal-advisory-communication-154,Expenses Report.docx,doc_type,report,synonym,Report,True
+https://northbridge.sharepoint.example/sites/it-team-137,Expenses Template.docx,doc_type,Tmplate,fuzzy,Template,True
+https://northbridge.sharepoint.example/sites/people-communication-043,It Security Report.docx,doc_type,Reports,synonym,Report,True
+https://northbridge.sharepoint.example/sites/people-team-115,Leave Guide.docx,doc_type,Guidelines,synonym,Guide,True
+https://northbridge.sharepoint.example/sites/marketing-team-167,Tax Update Policy.docx,doc_type,Policies,synonym,Policy,True
+https://northbridge.sharepoint.example/sites/tax-communication-175,Engagement Letter Report.docx,doc_type,Reports,synonym,Report,True
