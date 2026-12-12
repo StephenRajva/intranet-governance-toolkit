@@ -61,14 +61,14 @@ def main(out: Path = ROOT / "reports") -> dict:
     }
 
     with pd.ExcelWriter(out / "Intranet_Governance_Review.xlsx", engine="openpyxl") as xw:
-        pd.DataFrame(list(kpi.items()), columns=["Measure", "Value"]).to_excel(xw, "Summary", index=False)
-        life.to_excel(xw, "Site lifecycle", index=False)
-        issues.to_excel(xw, "Metadata issues", index=False)
-        compliance.to_excel(xw, "Compliance by site", index=False)
-        dups.to_excel(xw, "Duplicates", index=False)
-        pages.to_excel(xw, "Page analytics", index=False)
-        gaps.to_excel(xw, "Search gaps", index=False)
-        req_sum.to_excel(xw, "Request SLA", index=False)
+        pd.DataFrame(list(kpi.items()), columns=["Measure", "Value"]).to_excel(xw, sheet_name="Summary", index=False)
+        life.to_excel(xw, sheet_name="Site lifecycle", index=False)
+        issues.to_excel(xw, sheet_name="Metadata issues", index=False)
+        compliance.to_excel(xw, sheet_name="Compliance by site", index=False)
+        dups.to_excel(xw, sheet_name="Duplicates", index=False)
+        pages.to_excel(xw, sheet_name="Page analytics", index=False)
+        gaps.to_excel(xw, sheet_name="Search gaps", index=False)
+        req_sum.to_excel(xw, sheet_name="Request SLA", index=False)
         for ws in xw.sheets.values():
             ws.freeze_panes = "A2"
             ws.auto_filter.ref = ws.dimensions
